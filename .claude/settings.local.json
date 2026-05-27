@@ -23,7 +23,10 @@
       "Bash(curl -s \"https://graphql.anilist.co\" -H \"Content-Type: application/json\" -A \"Mozilla/5.0\" --data '{\"query\":\"query{Media\\(id:966,type:ANIME\\){title{native romaji english}synonyms}}\"}')",
       "Bash(curl *)",
       "PowerShell(Move-Item *)",
-      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\USER-PC\\\\Opening\" -Depth 1 | Where-Object { $_.Name -ne \"node_modules\" -and $_.Name -ne \".claude\" } | Select-Object Name, PSIsContainer)"
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\USER-PC\\\\Opening\" -Depth 1 | Where-Object { $_.Name -ne \"node_modules\" -and $_.Name -ne \".claude\" } | Select-Object Name, PSIsContainer)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
     ]
   }
 }
